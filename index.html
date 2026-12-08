@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-tSFLLxD1AfkSFoat6ZCCR8vrjpfj8WEUZUWUv20nqWo=' 'sha256-G+sVnT/yyl0SaAUzSw0C7eUKdXPxxTkGvXpMV/sZzrA=' https://static.cloudflareinsights.com/beacon.min.js; script-src-attr 'none'; style-src 'sha256-4rcpeLqyp6Z2rWLIDqQrNnxwDMkJysWR3OzVJ/GWBxM='; style-src-attr 'none'; connect-src https://cloudflareinsights.com; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-tSFLLxD1AfkSFoat6ZCCR8vrjpfj8WEUZUWUv20nqWo=' 'sha256-V10IJpSHh2Z5Jfrh5KNF7YQf/7kLhZ6Vd5fIsXXyHkk=' https://static.cloudflareinsights.com/beacon.min.js; script-src-attr 'none'; style-src 'sha256-4rcpeLqyp6Z2rWLIDqQrNnxwDMkJysWR3OzVJ/GWBxM='; style-src-attr 'none'; connect-src https://cloudflareinsights.com; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'self'">
 <!-- Cloudflare Web Analytics runs only on the GitHub Pages game; never in local downloads. -->
 <script>
 (function () {
@@ -255,7 +255,7 @@ body.font-large .bbs-badge,body.font-large .bbs-tagline,body.font-large .bbs-log
   #play #storyPanel .dpad{grid-template-columns:repeat(3,38px);grid-template-rows:repeat(2,33px)}
 }
 
-/* v1.2.3: style elements use a pinned content hash; no raw style attributes. */
+/* v1.2.4: style elements use a pinned content hash; no raw style attributes. */
 #helpDialog{max-width:570px;background:#15212d;border:1px solid #cfaa73;color:#ece1c9;border-radius:4px;padding:25px;box-shadow:0 15px 55px #0009}
 #helpDialog h2{margin:0 0 9px;font-weight:normal}
 .class-card .class-description{font-size:13px}
@@ -271,7 +271,7 @@ body.font-large .bbs-badge,body.font-large .bbs-tagline,body.font-large .bbs-log
       <h2 id="bbsTitle" class="bbs-title">THE CINDER ROAD BBS</h2>
       <p id="bbsDescription" class="bbs-tagline">One strange bell. Ten roads. An adventure waiting on the other end of the line.</p>
       <p class="bbs-divider" aria-hidden="true">+ - - - - - - - - - - - - - - - - - - - - - +</p>
-      <pre id="bbsLog" class="bbs-log" aria-hidden="true">CINDER TERMINAL v1.2.3
+      <pre id="bbsLog" class="bbs-log" aria-hidden="true">CINDER TERMINAL v1.2.4
 NODE 01 / BRIARFALL
 MODEM READY
 
@@ -308,7 +308,7 @@ MODEM READY
 </section>
 <a id="pageSkip" class="skip-link" href="#mainGame">Skip to game content</a>
 <div class="shell">
-<header class="mast"><div class="brand"><div class="eyebrow">An adventure from the age of dial-up dreams</div><h1>THE <span>CINDER</span> ROAD</h1><small>AN ORIGINAL SOLO FANTASY CHRONICLE  /  VERSION 1.2.3</small></div><button id="mobileMenuToggle" class="btn-minor mobile-menu-toggle" type="button" aria-controls="gameToolbar" aria-expanded="false">⚙ Options</button><div id="gameToolbar" class="toolbar"><span id="autosave" class="autosave">OFFLINE • LOCAL SAVE</span><button id="textBtn" class="btn-minor" type="button" aria-pressed="false" title="Use larger type">LARGER TEXT</button><button id="contrastBtn" class="btn-minor" type="button" aria-pressed="false" title="Use a high-contrast palette">HIGH CONTRAST</button><button id="commandToggle" class="btn-minor" type="button" aria-pressed="false" aria-controls="commandPanel">TEXT COMMANDS: OFF</button><button id="combatBtn" class="btn-minor" type="button" aria-pressed="false" title="Toggle gentler combat damage and fewer random encounters">COMBAT: CLASSIC</button><button id="exportBtn" class="btn-minor" type="button">EXPORT SAVE</button><button id="importBtn" class="btn-minor" type="button">IMPORT SAVE</button><button id="restoreBtn" class="btn-minor hidden" type="button" title="Restore an earlier local snapshot of your character">RESTORE BACKUP</button><input id="importFile" type="file" accept=".json,application/json" tabindex="-1" class="sr-only" aria-label="Choose a Cinder Road save file"><button id="replayIntroBtn" class="btn-minor" type="button">REPLAY OPENING</button><button id="helpBtn" class="btn-minor" type="button">HOW TO PLAY</button><button id="resetBtn" class="btn-minor" type="button">NEW CHRONICLE</button></div></header>
+<header class="mast"><div class="brand"><div class="eyebrow">An adventure from the age of dial-up dreams</div><h1>THE <span>CINDER</span> ROAD</h1><small>AN ORIGINAL SOLO FANTASY CHRONICLE  /  VERSION 1.2.4</small></div><button id="mobileMenuToggle" class="btn-minor mobile-menu-toggle" type="button" aria-controls="gameToolbar" aria-expanded="false">⚙ Options</button><div id="gameToolbar" class="toolbar"><span id="autosave" class="autosave">OFFLINE • LOCAL SAVE</span><button id="textBtn" class="btn-minor" type="button" aria-pressed="false" title="Use larger type">LARGER TEXT</button><button id="contrastBtn" class="btn-minor" type="button" aria-pressed="false" title="Use a high-contrast palette">HIGH CONTRAST</button><button id="commandToggle" class="btn-minor" type="button" aria-pressed="false" aria-controls="commandPanel">TEXT COMMANDS: OFF</button><button id="combatBtn" class="btn-minor" type="button" aria-pressed="false" title="Toggle gentler combat damage and fewer random encounters">COMBAT: CLASSIC</button><button id="exportBtn" class="btn-minor" type="button">EXPORT SAVE</button><button id="importBtn" class="btn-minor" type="button">IMPORT SAVE</button><button id="restoreBtn" class="btn-minor hidden" type="button" title="Restore an earlier local snapshot of your character">RESTORE BACKUP</button><input id="importFile" type="file" accept=".json,application/json" tabindex="-1" class="sr-only" aria-label="Choose a Cinder Road save file"><button id="replayIntroBtn" class="btn-minor" type="button">REPLAY OPENING</button><button id="helpBtn" class="btn-minor" type="button">HOW TO PLAY</button><button id="resetBtn" class="btn-minor" type="button">NEW CHRONICLE</button></div></header>
 <p id="saveTransferStatus" class="sr-only" role="status" aria-live="polite"></p><div id="setup" class="setup"><div class="eyebrow">The road begins · Briarfall</div><h2 id="setupTitle" tabindex="-1">Every legend begins with a name.</h2><p>One continuous fantasy adventure across ten realms. Beyond Briarfall's walls, something has silenced the old bell tower. The village keeper is searching for a traveler willing to follow a forgotten road. Choose a calling: steel, arrows, magic, music, or shadows.</p><label for="charName">NAME YOUR ADVENTURER</label><input id="charName" class="nameinput" type="text" maxlength="24" placeholder="e.g. Rowan" autocomplete="off" value="Rowan"><div class="eyebrow">Choose your calling</div><div id="classGrid" class="class-grid"></div><button id="startBtn" class="bigbutton" type="button">BEGIN THE ADVENTURE →</button><button id="continueBtn" class="bigbutton continue" type="button">CONTINUE SAVED GAME →</button><p class="setup-note">No account or internet required. Five distinct classes, optional class-specific interactions, noncombat encounters, equipment, and tavern tales. Game progress stays in your browser when storage is available. Export your save to protect it when switching devices. Keyboard, mouse, touch, and screen-reader controls are included. On the public GitHub Pages website, Cloudflare collects basic website visit analytics; no character names, saved games, or gameplay choices are sent by the game. Downloaded copies do not load analytics.</p></div>
 <div id="play" class="hidden" data-mobile-view="adventure"><div class="topline"><div><strong id="storyDay">DAY 1</strong> <span aria-hidden="true">/</span> <span id="storyRegion">THE WESTERN MARCH</span></div><span id="questHeader">MAIN QUEST: A STRANGE SILENCE</span></div><div class="mobile-vitals" id="mobileVitals"><span id="mobileHeroName">Adventurer</span><span id="mobileVitalValues" class="mobile-vitals-values">HP — · Focus —</span></div><p id="announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p><main id="mainGame" tabindex="-1" class="layout">
 <section id="mapPanel" class="panel" aria-label="Overworld map"><div class="panelpad"><div id="mapRegion" class="section-label">THE WESTERN MARCH <em>13 × 10</em></div><div class="mapbox"><div id="map" class="mapgrid" role="group" aria-label="Overworld map. Only adjacent traversable squares can be selected."></div></div><div class="maplegend"><span><b>@</b> You</span><span><b>⌂</b> Briarfall</span><span><b>♣</b> Forest</span><span><b>✧</b> Shrine</span><span><b>⌘</b> Ruins</span><span><b>♜</b> Tower</span></div><p class="maphelp">Move with arrow keys, WASD, the directional buttons, or click an adjacent map tile.</p><div class="locationbox"><div class="eyebrow">YOUR LOCATION</div><h3 id="placeTitle" class="place-title" tabindex="-1"></h3><p id="placeDesc" class="place-desc"></p><p id="routes" class="maphelp"></p></div></div></section>
@@ -344,6 +344,17 @@ const FIRST_MAP = WORLD.slice();
 const FIRST_PLACES = {...PLACES};
 const PLACE_KEYS=['v','r','s','t','c','b','f'];
 function chapter(){return CAMPAIGN[G?.book||1]}
+// Resolve a settlement from the campaign itself, not from a transient map tile
+// or a previous region's NPC state. Old save files need no migration.
+function settlementName(book=G?.book){
+ const n=Number(book);
+ if(n===1)return 'Briarfall Village';
+ return Number.isInteger(n)&&n>=2&&n<=10&&CAMPAIGN[n]?.hub||'the nearest settlement';
+}
+function regionName(book=G?.book){
+ const n=Number(book);
+ return Number.isInteger(n)&&n>=1&&n<=10&&CAMPAIGN[n]?.region||'the surrounding region';
+}
 function hydrateBook(){
  if(!G)return;
  G.book=Math.min(10,Math.max(1,Number(G.book)||1));
@@ -401,8 +412,8 @@ const ROAD_BRIDGES={
 function advanceRoad(){
  if(!G||G.combat||G.quest!==4||G.book>=10)return false;
  const finished=G.book;
- if(G.choices[G.book])push(`The settlement remembers your choice. ${townChoiceText(G.choices[G.book])}`, 'reward');
- if(G.bookFlags.wardenHelped)push(`As you leave, ${wardenName()} promises to carry news of your kindness along the roads. Your reputation now reaches ${G.goodwill} settlements.`,'reward');
+ if(G.choices[finished])push(`The people of ${settlementName(finished)} remember your choice. ${townChoiceText(G.choices[finished])}`, 'reward');
+ if(G.bookFlags.wardenHelped)push(`As you leave ${settlementName(finished)}, ${wardenName(finished)} promises to carry news of your kindness along the roads. Your reputation now reaches ${G.goodwill} settlements.`,'reward');
  if(!G.history.includes(finished))G.history.push(finished);
  push(ROAD_BRIDGES[finished]||'With the danger behind you, another distant road calls.');
  if(G.choices[finished]==='shelter')push('A traveler you once fed has carried news of your kindness ahead. An innkeeper in the next land has heard your name.');
@@ -521,7 +532,7 @@ function pursueCalling(){
  case 'rogue':{const found=pass?14+G.book*2:6+G.book;G.gold+=found;
   push(pass?`You discover a concealed route behind the market and recover ${found} coins from an abandoned smuggler’s stash.`:`You follow a narrow service passage to an overlooked cache holding ${found} coins.`,'reward');break;}
  }
- push(`Your ${cls().name.toLowerCase()} calling has been used here. Try another settlement to discover a new opportunity.`,'reward');done();
+ push(`Your ${cls().name.toLowerCase()} calling has been used in ${settlementName()}. Try another settlement to discover a new opportunity.`,'reward');done();
 }
 function train(stat){
  if(G.combat||G.dungeon){say('Train your abilities when you are out of danger and above ground.');return}
@@ -701,14 +712,20 @@ function renderTab(){document.querySelectorAll('[data-tab]').forEach(el=>{const 
  if(G.flags.rumor)itemRow(panel,'Tavern rumor','A hidden cache rests inside the southern Hushed Cave.');
  if(G.flags.caveOpened)itemRow(panel,'Hushed Cave','You found the travel chest and the oak-bone charm.');
  }
- if(G.bookFlags.wardenHelped)itemRow(panel,'A friend on this road',`${wardenName()} remembers you returned a missing traveler’s token.`);
+ if(G.bookFlags.wardenHelped)itemRow(panel,'A friend on this road',`${wardenName()} of ${settlementName()} remembers you returned a missing traveler’s token.`);
  if(G.bookFlags.cofferOpened)itemRow(panel,'Hidden coffer','You recovered a secret cache among the ruins.');
  itemRow(panel,'Road encounters',`${Object.keys(G.road.completed).length} roadside stories resolved. Town goodwill: ${G.goodwill}. These choices can influence the final battle.`);
  if(G.road.tavern[G.book]?.meal)itemRow(panel,'The common table','You shared a hot meal with travelers in this settlement. The innkeeper remembers.');
- if(!G.bookFlags.wardenHelped)itemRow(panel,'Optional favor',`A lost traveler’s token can be found at the bridge (═). Return it to ${wardenName()} at the settlement (⌂).`);
+ if(!G.bookFlags.wardenHelped)itemRow(panel,'Optional favor',`A lost traveler’s token can be found at the bridge (═). Return it to ${wardenName()} in ${settlementName()} (⌂).`);
  if(!G.bookFlags.cofferOpened)itemRow(panel,'Optional discovery','A key in the cave (◈) might open a coffer in the ruins (⌘), or you could try one d20 ability check. Beneath every cave is an optional six-room undercroft.');
  itemRow(panel,'Goodwill',`${G.goodwill||0} settlements remember your help. These friendships can aid the final battle.`);
-  if(G.choices[G.book])itemRow(panel,'Your town decision',townChoiceText(G.choices[G.book]));
+  if(G.choices[G.book])itemRow(panel,`Your choice in ${settlementName()}`,townChoiceText(G.choices[G.book]));
+  // A historic choice belongs to its original settlement, even in later regions.
+  for(const [pastBook,choice] of Object.entries(G.choices).sort((a,b)=>Number(a[0])-Number(b[0]))){
+   const n=Number(pastBook);
+   if(n!==G.book&&Number.isInteger(n)&&n>=1&&n<=10&&['shelter','watch','lore'].includes(choice))
+    itemRow(panel,`Remembered in ${settlementName(n)}`,townChoiceText(choice));
+  }
   const ds=G.dungeons[G.book];if(ds)itemRow(panel,'The forgotten undercroft',ds.cleared?'Its guardian was defeated and its echo recovered.':`Explored rooms: ${['gallery','cistern','gate'].filter(k=>ds[k]).length}/3. Visit the cave to continue.`);
   itemRow(panel,'Your calling',G.bookFlags.classMoment?`You have followed your ${cls().name.toLowerCase()} calling in this region.`:`Visit the settlement to discover a ${cls().name.toLowerCase()}-specific opportunity.`);
   itemRow(panel,'Ability progression',`${unspent()} unspent points. Earn one per level and improve attributes on the character sheet.`);
@@ -819,7 +836,7 @@ function roadSuccess(text,{gold=0,goodwill=false,gear=true}={}){
  const type=G.road.pending.type,key=`${G.book}:${type}`;
  if(!G.road.completed[key]){
   G.road.completed[key]=true;
-  if(goodwill){G.goodwill=Math.min(10,G.goodwill+1);push('Word of your kindness travels to the nearest settlement. +1 goodwill.','reward')}
+  if(goodwill){G.goodwill=Math.min(10,G.goodwill+1);push(`Word of your kindness reaches ${settlementName()}. +1 goodwill.`,'reward')}
  }
  G.gold+=gold;push(text,'reward');if(gold)push(`You receive ${gold} gold.`, 'reward');
  if(gear)grantRoadReward();roadClear();done();
@@ -941,7 +958,7 @@ const ITEM_INFO={
  'lost-letter':{name:'A lost letter',description:'A sealed letter from the road, addressed to Sera the traveling chronicler. Return it to her in any settlement.'}
 };
 const WARDEN_NAMES=['Warden Toma','Warden Fen','Warden Olan','Warden Bris','Warden Eska','Warden Renn','Warden Vale','Warden Yara','Warden Tor','Warden Sorrel'];
-function wardenName(){return WARDEN_NAMES[G.book-1]||'the road warden'}
+function wardenName(book=G?.book){const n=Number(book);return Number.isInteger(n)&&n>=1&&n<=10?WARDEN_NAMES[n-1]:'the local road warden'}
 function regionItem(type){return `r${G.book}:${type}`}
 function hasRegionItem(type){return G.items.includes(regionItem(type))}
 function findPortableItem(type){return G.items.find(item=>typeof item==='string'&&item.endsWith(`:${type}`))}
@@ -1027,7 +1044,7 @@ function giveToken(){
  G.items.splice(G.items.indexOf(regionItem('road-token')),1);
  G.bookFlags.wardenHelped=true;G.goodwill=(G.goodwill||0)+1;
  const reward=10+G.book;G.gold+=reward;G.potions++;
- say(`${wardenName()} recognizes the token and returns it to its owner. “I thought no one would bother searching.” The grateful warden gives you ${reward} gold and a healing tonic. You have earned a friend on this road.`, 'reward');
+ say(`${wardenName()} of ${settlementName()} recognizes the token and returns it to its owner. “I thought no one would bother searching.” The grateful warden gives you ${reward} gold and a healing tonic. You have earned a friend on this road.`, 'reward');
 }
 function dialogue(person='ally',topic='greeting'){
  if(G.combat){say('There is no time for conversation during combat.');return}
@@ -1123,7 +1140,7 @@ function chooseTownHelp(choice){if(G.combat||G.dungeon||here()!=='v'){say('Speak
  if(choice==='shelter'){G.gold-=5;G.goodwill=Math.min(10,(G.goodwill||0)+1);G.bookFlags.freeRest=true;push('You divide your provisions among weary travelers. A grandmother tells you her family name. The innkeeper offers you one free night and promises the name will not be forgotten.','reward')}
  else if(choice==='watch'){if(abilityCheck('might',11+Math.floor(G.book/3),'Defend the town gates')){G.gold+=8+G.book;G.bookFlags.watchShield=true;push('You hold the gate against prowling shadows. The watch captain rewards you and promises support in your next major fight.','reward')}else{G.hp=Math.max(1,G.hp-4);G.bookFlags.watchShield=true;push('The shadows wound you, but the guard holds firm. The watch lends you a protective token for the next great battle.','reward')}}
  else if(choice==='lore'){if(abilityCheck('spirit',11+Math.floor(G.book/3),'Decipher forbidden records')){G.bookFlags.insight=true;push(`You uncover a forgotten weakness in ${chapter().boss}'s magic. Your knowledge will weaken that enemy when you meet.`, 'reward')}else{G.gold+=5;push('The symbols elude you, but a hidden margin reveals five coins beneath the inn’s old floorboards, and a clue to the Unmaker’s grief.','reward')}}
- push(`Your decision matters in ${chapter().hub}. It is written in your journal.`);done();}
+ push(`Your decision matters in ${settlementName()}. It is written in your journal.`);done();}
 
 // v0.9: optional, persistent living-world systems. Fully offline and save-compatible.
 const LOST_LETTERS={
@@ -1185,7 +1202,7 @@ function returnLostLetter(){
  G.items.splice(G.items.indexOf(item),1);
  if(!G.world.lettersDelivered.includes(book))G.world.lettersDelivered.push(book);
  G.world.seraTrust=Math.min(30,G.world.seraTrust+2);G.potions++;
- push(`You return a letter found in ${info.where}. Sera reads it in silence. ${info.reply}`,'epilogue');
+ push(`You return a letter found in ${info.where} to Sera in ${settlementName()}. She reads it in silence. ${info.reply}`,'epilogue');
  push('Sera entrusts you with a healing tonic. The record of this letter will remain in your journal, even after you leave this region.','reward');
  if(G.world.lettersDelivered.length===5)push('Five letters now tell one story. Sera knows the name at the heart of Kael Veyr’s grief. Her testimony may weaken the Unmaker.','epilogue');
  conversation=null;done();
@@ -1214,7 +1231,7 @@ function seraSupplies(){
  conversation=null;done();
 }
 function renderSeraConversation(panel){
- const w=G.world;if(!w.seraMet.includes(G.book)){w.seraMet.push(G.book);push(`Sera the traveling chronicler recognizes you at ${PLACES.v.title}. She opens her ledger to a clean page.`, 'story');persist()}
+ const w=G.world;if(!w.seraMet.includes(G.book)){w.seraMet.push(G.book);push(`Sera the traveling chronicler recognizes you at ${settlementName()}. She opens her ledger to a clean page.`, 'story');persist()}
  const section=document.createElement('section');section.className='conversation';section.setAttribute('aria-label','Conversation with Sera, traveling chronicler');
  const heading=document.createElement('h4');heading.textContent='CONVERSATION · SERA THE CHRONICLER';section.append(heading);
  const p=document.createElement('p');p.textContent=seraMemory();section.append(p);
@@ -1670,7 +1687,7 @@ $('introPause').onclick=()=>{
 };
 // v1.2.0: an entirely simulated, never-networked BBS connection before the cinematic.
 // Status is announced by screen readers at major milestones only.
-const BBS_IDLE=String.raw`CINDER TERMINAL v1.2.3
+const BBS_IDLE=String.raw`CINDER TERMINAL v1.2.4
 NODE 01 / BRIARFALL
 MODEM READY
 
@@ -1726,7 +1743,7 @@ function connectBbs(){
  $('bbsSkipDial').focus();
  $('bbsLink').textContent='LINE: DIALING';
  $('bbsStatus').textContent='INITIALIZING MODEM . . .';
- $('bbsLog').textContent='CINDER TERMINAL v1.2.3\nNODE 01 / BRIARFALL\n';
+ $('bbsLog').textContent='CINDER TERMINAL v1.2.4\nNODE 01 / BRIARFALL\n';
  $('bbsAnnouncement').textContent='Simulated modem dialing sequence started. Skip dialing at any time.';
  bbsTimer=setInterval(()=>{
   if(!bbsActive||!bbsConnecting){clearBbsClock();return;}
